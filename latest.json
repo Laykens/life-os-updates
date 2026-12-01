@@ -1,0 +1,11 @@
+{
+  "version": "0.2.1",
+  "notes": "Кнопка оновлення, робота в треї, завдання дня та підсумок тижня від Гаврика.",
+  "pub_date": "2026-12-01T11:38:42.154Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWlIY3QvWlg1bkFXZU5ySWk2OSs0d1dSa2hYMVZ2azEvek5VT2dSR3lxVUxFYU4rY2Jwd3BOKy9aeEw2Z3hYLzR3TDh5THFzRTlDN3VsWGFHZmN6R0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1MTIxCWZpbGU6TGlmZSBPU18wLjIuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEKdmtzckxTY2ZsMWRoTHFqRHBZTGNYRGlmdU5sT3N2ek80QXlCUExKdURrS0dyZXVJMTYxY0pOSUhaMFFQOVBIL0xudkxtTyt1WnJLYlBvS0JJdGlqRGc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.1-setup.exe"
+    }
+  }
+}
