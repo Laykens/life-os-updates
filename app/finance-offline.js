@@ -1,8 +1,8 @@
 
 const prefix = 'life-os-shell-';
-const name = prefix + "20d0f026788b007c";
+const name = prefix + "305084ff9c86578f";
 const scope = new URL(self.registration.scope);
-const assets = new Set(["assets/CreditWorkspace-B5AfS8KY.css","assets/CreditWorkspace-CRHrz-s-.js","assets/InstallGate-CppY3uV5.js","assets/cloudCopyTransport-B0JeMmoc.js","assets/front-FDEYYZ8o.webp","assets/gamer-P4d9q4tI.webp","assets/gym-CzDW47Wi.webp","assets/index-B839cAil.js","assets/index-CZa6DuaD.css","assets/jump-DUAoaA5I.webp","assets/logo-CkQLH-PY.js","assets/money-kuz9iloO.webp","assets/phoneBackup-D7l54D0X.js","assets/point-D7jijax8.webp","assets/profile-TMRWulJC.webp","assets/side-BU_xNoyb.webp","assets/wave-CpPpY06O.webp","index.html"].map(file => new URL(file, scope).href));
+const assets = new Set(["assets/CreditWorkspace-CVimFroh.js","assets/CreditWorkspace-CgL4DzLv.css","assets/InstallGate-CBCEeRDS.js","assets/cloudCopyTransport-BUmTbhUQ.js","assets/front-FDEYYZ8o.webp","assets/gamer-P4d9q4tI.webp","assets/gym-CzDW47Wi.webp","assets/index-BSeGwu55.js","assets/index-CZa6DuaD.css","assets/jump-DUAoaA5I.webp","assets/logo-CkQLH-PY.js","assets/money-kuz9iloO.webp","assets/phoneBackup-BkdsFcQp.js","assets/point-D7jijax8.webp","assets/profile-TMRWulJC.webp","assets/side-BU_xNoyb.webp","assets/wave-CpPpY06O.webp","index.html"].map(file => new URL(file, scope).href));
 const index = new URL('index.html', scope).href;
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(name).then(cache => cache.addAll([...assets])));
