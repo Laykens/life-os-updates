@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2",
-  "notes": "Харчування, нове лого, простіший Гаврик. Дані краще захищені: копії кілька разів на день і для всіх розділів, екран порятунку при збої.",
-  "pub_date": "2026-12-01T19:26:44.202Z",
+  "version": "0.2.3",
+  "notes": "Ліміт на день до дня зарплати, за бажанням перевірка нової версії раз на день, зручніші дрібниці.",
+  "pub_date": "2026-12-01T22:32:50.937Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhSK250UDlkcFgzSi9pYXhjN1hWNmRxbEhBWTBEZXIrVWVUWmNBMXJiYkxnQS9yVmVYMWZhckhQai85ZS9ReE4rRi92ZjQycHlEMnpOV1RZREpndUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUzMjAzCWZpbGU6TGlmZSBPU18wLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjIKNEpEaGNwTitOYTh2czlmcnZZcjJkQk8wZ2xWb2RhQ21KKzFxWlF4c050VGtHV3pIWStRd2VNaldhVXdacFdNRHQ4ZFB0NUJHWjROSDQzYjgxYk5UREE9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.2-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXBWYW1SUVFBWU52SGp4RnpsVTRVdW94Ui9oaUxMSURSdFZGa0RhVDVJalJMNXg1NHNCVzJ5RWljZFgwZVRhbzVjWWhsOGlaYjJJelFWZzVZaHUvRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY0MzcwCWZpbGU6TGlmZSBPU18wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKamZKWk12TGpnM0xJZ1Q3VUN3ckVBMnNhMENNUVZqMGRWQVR2ZW5jRVNnWmFNTXQvS0FMREpLMC8rUjVhRWhVSDJRK3NiaEtNSjRsL1ROYkhpK2Y2QWc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.3-setup.exe"
     }
   }
 }
