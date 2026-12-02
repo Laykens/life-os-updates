@@ -1,11 +1,11 @@
 {
-  "version": "0.2.14",
-  "notes": "- Синхронізація між телефоном і компʼютером: Налаштування → «Акаунт і синхронізація».\n- Зміни обмінюються самі; записи з обох пристроїв обʼєднуються.\n- У хмару йде лише зашифрована копія.",
-  "pub_date": "2026-12-02T22:04:02.009Z",
+  "version": "0.2.15",
+  "notes": "- Меню «Записати»: категорії плитками, вибір одним дотиком.\n- Повна форма операції простіша на телефоні.\n- Програма працює швидше.",
+  "pub_date": "2026-12-02T22:26:39.811Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXZsWjVmaWxOVE50RmJ2eHNBdzVwOVpsbGdYd1RlN0ptV1lYd3k0cFY2VVlzQjZvUjlIa2U0MW9xbnJ1UkNncVZvZkIwTlVxK0NDSE9BbWdkL3llQlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ5MDQwCWZpbGU6TGlmZSBPU18wLjIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNApDMFFIZElWbXBUaW51Z3ZOeCtxZElRbDBZdHJRK21kbnY5ZTFGWWZxQUtFVGpJNzcxNG1zbnVnM0hBUkpUV1pzRTU4ZlIrOGRiazJ2SHpXcjNVNzhDZz09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.14-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhHaFBoeitDTlhsQnY1QUhnVDZ0VEc5dVk4bGswdURuUjFnRXU4UE16dUtQZUxmTUs3N1E4ZTJGWXRLNGZNbTRMWVlrcW5iTU1aZGxZanZidlIzOXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwMzk4CWZpbGU6TGlmZSBPU18wLjIuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNQp1cnhDdHZJKzJiL2IxbHJ4bGFDVnhFdHI5UytudHRrWEFxRHArM2NJQ2lFWUo4WTc2QUVoelJQb3p5M0s2NmxQdThGUEV5OEEyblJGNHVldmxGRjNBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.15-setup.exe"
     }
   }
 }
