@@ -1,11 +1,11 @@
 {
-  "version": "0.2.6",
-  "notes": "Вікно з усіма категоріями й нова категорія зі значком і кольором просто під час запису; можна затиснути кнопку нижньої панелі й провести до іншої; другий колір теми можна обрати самому; на телефоні оновлення ставиться саме, а нижня панель більше не піднімається.",
-  "pub_date": "2026-12-02T12:01:07.315Z",
+  "version": "0.2.7",
+  "notes": "Нижня панель на телефоні стоїть нижче й не піднімається сама; підсвітка під час перетягування не виходить за межі панелі.",
+  "pub_date": "2026-12-02T16:03:40.298Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhicUY1NEVMUTlVQU10eTFLTFM3TnE5WTFIZElGZlB3T3FURnR0L3cxV21tdktWcDNHcHpaUEY4ZlFZU2tRQVNJVlNQcTI0Y2FncTJDOFlZUVJualFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjEyODY2CWZpbGU6TGlmZSBPU18wLjIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjYKQlVibUVBREM2Vi9lZ1lNUGQ2aHZiOEtlYVE0VnpqV0ZYMkpBRHRRNjBQbmNOWlB3MTlsWkFoNXBDSzRxa3FZZVdtNGlMYjA0Y1d6YlBBTG56RERQQ0E9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.6-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWtEYS9tbkp1UUhmU2d1WDFiVFZ5djdaRlAxTWwvL3ZPV05tZ1pMRHo5WG1BZ1VpdDFpbWx0cTZpbkZjeGd5dlJLR0psdjdrWTdOcWRXWXlHRFlyb3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI3NDE5CWZpbGU6TGlmZSBPU18wLjIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjcKc0NuTnVmcUY4ZVI4ZHN4TXlUWEVDazMrSVFkM2NvNWZlSjBxY1U4MVJJQnBLSFZNSmxVQzNtNEhXd05yT0F5bE81MWFMV0hNNGMwRExMSjgwT2FtRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.7-setup.exe"
     }
   }
 }
