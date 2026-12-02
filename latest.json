@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "notes": "Ліміт на день до дня зарплати, за бажанням перевірка нової версії раз на день, зручніші дрібниці.",
-  "pub_date": "2026-12-01T22:32:50.937Z",
+  "version": "0.2.4",
+  "notes": "19 тем, серед них скляна «Аврора», плавні анімації вікон, Лайт і Про на компі, коментар і вода в один дотик на телефоні, швидший запуск.",
+  "pub_date": "2026-12-02T10:53:28.909Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXBWYW1SUVFBWU52SGp4RnpsVTRVdW94Ui9oaUxMSURSdFZGa0RhVDVJalJMNXg1NHNCVzJ5RWljZFgwZVRhbzVjWWhsOGlaYjJJelFWZzVZaHUvRndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTY0MzcwCWZpbGU6TGlmZSBPU18wLjIuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjMKamZKWk12TGpnM0xJZ1Q3VUN3ckVBMnNhMENNUVZqMGRWQVR2ZW5jRVNnWmFNTXQvS0FMREpLMC8rUjVhRWhVSDJRK3NiaEtNSjRsL1ROYkhpK2Y2QWc9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.3-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVW94MzZjekRDcnIyT0tPNkxRbERkLzlUZGtXL3I1WVk4WEFBOXQ0THBXRWtLZk8zV3N3S0duMStSZTFRT2FLa2gySTFrdXhKRXduM1ZRbFdZTlU2ekFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA4ODA4CWZpbGU6TGlmZSBPU18wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKUUFHakxRSXNjUXp4aUFMRE5pTzFCMjdSdDZZVjlNaFlZY045enV3eW9qM3VLZmFZbi9vekdlNnlTcmg1RWQ1dVp5Q09rc2Ric2tBSXY4cHpYc0JwQWc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.4-setup.exe"
     }
   }
 }
