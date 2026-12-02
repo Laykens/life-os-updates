@@ -1,11 +1,11 @@
 {
-  "version": "0.2.7",
-  "notes": "Нижня панель на телефоні стоїть нижче й не піднімається сама; підсвітка під час перетягування не виходить за межі панелі.",
-  "pub_date": "2026-12-02T16:03:40.298Z",
+  "version": "0.2.8",
+  "notes": "Простіше вікно «Додати операцію» з кнопками «Мені повернули борг», «Погасив кредит», «Взяв позику», «Я дав у борг»; на телефоні будь-яке вікно закривається свайпом униз; повернулась кнопка «Категорії» в «Дані».",
+  "pub_date": "2026-12-02T16:41:24.301Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWtEYS9tbkp1UUhmU2d1WDFiVFZ5djdaRlAxTWwvL3ZPV05tZ1pMRHo5WG1BZ1VpdDFpbWx0cTZpbkZjeGd5dlJLR0psdjdrWTdOcWRXWXlHRFlyb3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI3NDE5CWZpbGU6TGlmZSBPU18wLjIuN194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjcKc0NuTnVmcUY4ZVI4ZHN4TXlUWEVDazMrSVFkM2NvNWZlSjBxY1U4MVJJQnBLSFZNSmxVQzNtNEhXd05yT0F5bE81MWFMV0hNNGMwRExMSjgwT2FtRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.7-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXJYeGU4bitCYWtEbjRCOWhUMW9oMUlVVmFwSFZsNy9QdGZuWHhNc1FraWs1WXluODRuOEZmUGJ6VWV5L042VUx0TjlWSDBITENHYzk2bVZKdEJOV3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5NjgzCWZpbGU6TGlmZSBPU18wLjIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjgKcms2ejQyeHpyUTB1eE5FRTBnUE1YNjIxK2lpYkd3MFV2K3BLVG5ic3I0KzJUZVhFZTA3N3NrYzkwbmlBUVo4dkhLVFNNcWM3K1cwVEtGV1dxTk81RHc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.8-setup.exe"
     }
   }
 }
