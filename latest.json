@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8",
-  "notes": "Простіше вікно «Додати операцію» з кнопками «Мені повернули борг», «Погасив кредит», «Взяв позику», «Я дав у борг»; на телефоні будь-яке вікно закривається свайпом униз; повернулась кнопка «Категорії» в «Дані».",
-  "pub_date": "2026-12-02T16:41:24.301Z",
+  "version": "0.2.9",
+  "notes": "- Нове бокове меню «Ще»: відкривається кнопкою внизу або свайпом від правого краю.\n- Будь-яке вікно можна закрити свайпом.\n- Плавніша бульбашка в нижньому меню, вона більше не виходить за краї.\n- Швидкий запис: менше порожнього місця знизу, більші кнопки.\n- Теми: прибрано Бджолу, Бурштин, Космос, Бриз і старі світлі; додано «Базова світла», «Тепла», «Блакитна».",
+  "pub_date": "2026-12-02T17:21:44.313Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXJYeGU4bitCYWtEbjRCOWhUMW9oMUlVVmFwSFZsNy9QdGZuWHhNc1FraWs1WXluODRuOEZmUGJ6VWV5L042VUx0TjlWSDBITENHYzk2bVZKdEJOV3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI5NjgzCWZpbGU6TGlmZSBPU18wLjIuOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjgKcms2ejQyeHpyUTB1eE5FRTBnUE1YNjIxK2lpYkd3MFV2K3BLVG5ic3I0KzJUZVhFZTA3N3NrYzkwbmlBUVo4dkhLVFNNcWM3K1cwVEtGV1dxTk81RHc9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.8-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVW9xVHExNllQcDhrclJOMFRJM2tHS2hpdkptTFVHNFNGbmN2bEtXR1U2STN4aGRmN1gvMFFKK2hpV0lEVDlxcmUyRHo0RzhMWmdQcXVteWxDNHo4NkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMyMTAzCWZpbGU6TGlmZSBPU18wLjIuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjkKZ2FRT3JWSG9lZlN0NFN0TXZQVHgvY2hFZHdkalhuZGlhWlFyd256ckNpbEpCTzNlbXZYcncwS2MzRGlEaVJYd0NJTmFxU1dCcHFhUndwUGtyTGtyRHc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.9-setup.exe"
     }
   }
 }
