@@ -1,11 +1,11 @@
 {
-  "version": "0.2.11",
-  "notes": "- Імпорт виписки: нову категорію можна створити прямо в рядку, як при записі витрати.\n- Обрана категорія сама переноситься на інші операції з тією ж назвою (наприклад, усі поїздки Bolt).",
-  "pub_date": "2026-12-02T19:58:05.416Z",
+  "version": "0.2.12",
+  "notes": "- Розділити покупку на кілька категорій: в історії й під час імпорту.\n- Іконки для рахунків: готівка, картка, банк, скарбничка, крипта та інші.\n- Імпорт: таксі окремо від громадського транспорту; скасовані покупки не рахуються.\n- Імпорт: банкомат і поповнення готівкою — переказом із «Готівкою»; кнопка «Переказ або борг» для переказів між своїми й боргів.\n- Версія програми й «Що нового» в налаштуваннях.",
+  "pub_date": "2026-12-02T20:46:04.826Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXNjWGp5NGZGWHJVa1ZZcVk0bGpHTkQyd0dYcktZN2hvbS9rY2JzUWY5YU41bjVUUGtORk50OXEvVlBhcWRYWUEwcmFFa2xNV1NEcWpOU3NXYm54U2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQxNDg1CWZpbGU6TGlmZSBPU18wLjIuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMQpsekRWQTVYVEN4dS9XTXZINmNSQmpBT2Y4N05PNTNaclY0TkhrTDJrZWFORzhsdW1Cc1BEU3hBUkxIalpScjlqQ2NmQStRa3BBM1RCWEYwTkJ3alVEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.11-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhzUGJvZTFHZHNhbDA3Mk9SOWNxeThDSGVIa2lLeHMzWXpUeDZnR3pEaXRBcE11NHJpaFcxZzlFYis3YUJ4bGF4MzRmNG5XWGxEbmVka1JRRUprb1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0MzYzCWZpbGU6TGlmZSBPU18wLjIuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMgp1alZZMjUrdGRaVHNWQXZUbnVPL3pTS3EvZXVtcGZSQWVvRnpZSzhsd2l4TXlCV3Y4ejRnNUw4MjEyOVRkdUN0UmNGMHdRR0JjNWdkVFhhMnV4WWxEUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.12-setup.exe"
     }
   }
 }
