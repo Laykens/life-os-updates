@@ -1,11 +1,11 @@
 {
-  "version": "0.2.12",
-  "notes": "- Розділити покупку на кілька категорій: в історії й під час імпорту.\n- Іконки для рахунків: готівка, картка, банк, скарбничка, крипта та інші.\n- Імпорт: таксі окремо від громадського транспорту; скасовані покупки не рахуються.\n- Імпорт: банкомат і поповнення готівкою — переказом із «Готівкою»; кнопка «Переказ або борг» для переказів між своїми й боргів.\n- Версія програми й «Що нового» в налаштуваннях.",
-  "pub_date": "2026-12-02T20:46:04.826Z",
+  "version": "0.2.13",
+  "notes": "- monobank сам підвантажує нові операції щогодини: на «Огляді» — «Записати» або «Переглянути».\n- Телефон: кругова діаграма витрат за місяць із перемиканням на графік по днях.\n- «Сьогодні»: баланс і скільки ще можна витратити цього місяця.\n- Тап по операції показує кнопки: Змінити, Шаблон, Поділити, Чек, Видалити.\n- Захист від випадкових свайпів; Гаврик вимкнений за замовчуванням.",
+  "pub_date": "2026-12-02T21:45:59.791Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhzUGJvZTFHZHNhbDA3Mk9SOWNxeThDSGVIa2lLeHMzWXpUeDZnR3pEaXRBcE11NHJpaFcxZzlFYis3YUJ4bGF4MzRmNG5XWGxEbmVka1JRRUprb1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ0MzYzCWZpbGU6TGlmZSBPU18wLjIuMTJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMgp1alZZMjUrdGRaVHNWQXZUbnVPL3pTS3EvZXVtcGZSQWVvRnpZSzhsd2l4TXlCV3Y4ejRnNUw4MjEyOVRkdUN0UmNGMHdRR0JjNWdkVFhhMnV4WWxEUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.12-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWs0ZGZESDB4alZWdW01SWRhakl5L25VbCs0aWRYRVloVTlRNXFLd1kya2NUUkE1d05jdU5Bc1plQktGQ3h2c09nd2xvR1lJOGhiQlYyWjBvaWlmTUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ3OTU4CWZpbGU6TGlmZSBPU18wLjIuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMwpUODkvMFJXallXanRUazFYa2NyZnMrYkNNK1NxTnhMTlRWc3JXVndxZ1M4R2tPbERpRVoyRWExNlpMUjQ5U00wUHFJNFhPNlFlaGJFc0JLZmcwaGxCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.13-setup.exe"
     }
   }
 }
