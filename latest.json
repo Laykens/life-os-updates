@@ -1,11 +1,11 @@
 {
-  "version": "0.2.13",
-  "notes": "- monobank сам підвантажує нові операції щогодини: на «Огляді» — «Записати» або «Переглянути».\n- Телефон: кругова діаграма витрат за місяць із перемиканням на графік по днях.\n- «Сьогодні»: баланс і скільки ще можна витратити цього місяця.\n- Тап по операції показує кнопки: Змінити, Шаблон, Поділити, Чек, Видалити.\n- Захист від випадкових свайпів; Гаврик вимкнений за замовчуванням.",
-  "pub_date": "2026-12-02T21:45:59.791Z",
+  "version": "0.2.14",
+  "notes": "- Синхронізація між телефоном і компʼютером: Налаштування → «Акаунт і синхронізація».\n- Зміни обмінюються самі; записи з обох пристроїв обʼєднуються.\n- У хмару йде лише зашифрована копія.",
+  "pub_date": "2026-12-02T22:04:02.009Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWs0ZGZESDB4alZWdW01SWRhakl5L25VbCs0aWRYRVloVTlRNXFLd1kya2NUUkE1d05jdU5Bc1plQktGQ3h2c09nd2xvR1lJOGhiQlYyWjBvaWlmTUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ3OTU4CWZpbGU6TGlmZSBPU18wLjIuMTNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMwpUODkvMFJXallXanRUazFYa2NyZnMrYkNNK1NxTnhMTlRWc3JXVndxZ1M4R2tPbERpRVoyRWExNlpMUjQ5U00wUHFJNFhPNlFlaGJFc0JLZmcwaGxCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.13-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXZsWjVmaWxOVE50RmJ2eHNBdzVwOVpsbGdYd1RlN0ptV1lYd3k0cFY2VVlzQjZvUjlIa2U0MW9xbnJ1UkNncVZvZkIwTlVxK0NDSE9BbWdkL3llQlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQ5MDQwCWZpbGU6TGlmZSBPU18wLjIuMTRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNApDMFFIZElWbXBUaW51Z3ZOeCtxZElRbDBZdHJRK21kbnY5ZTFGWWZxQUtFVGpJNzcxNG1zbnVnM0hBUkpUV1pzRTU4ZlIrOGRiazJ2SHpXcjNVNzhDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.14-setup.exe"
     }
   }
 }
