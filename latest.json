@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9",
-  "notes": "- Нове бокове меню «Ще»: відкривається кнопкою внизу або свайпом від правого краю.\n- Будь-яке вікно можна закрити свайпом.\n- Плавніша бульбашка в нижньому меню, вона більше не виходить за краї.\n- Швидкий запис: менше порожнього місця знизу, більші кнопки.\n- Теми: прибрано Бджолу, Бурштин, Космос, Бриз і старі світлі; додано «Базова світла», «Тепла», «Блакитна».",
-  "pub_date": "2026-12-02T17:21:44.313Z",
+  "version": "0.2.10",
+  "notes": "- Імпорт виписки напряму з monobank: картки, період, категорії з твоєї історії й за типом магазину.\n- Налаштування «Категорії за типом магазину» для імпорту.\n- Свайп між вкладками фінансів на телефоні.\n- Нагадування зробити копію на телефоні — раз на 14 днів; у вікні копій видно, чи захищені дані від автоочищення.\n- Дрібні виправлення й прибирання.",
+  "pub_date": "2026-12-02T19:38:41.971Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVW9xVHExNllQcDhrclJOMFRJM2tHS2hpdkptTFVHNFNGbmN2bEtXR1U2STN4aGRmN1gvMFFKK2hpV0lEVDlxcmUyRHo0RzhMWmdQcXVteWxDNHo4NkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjMyMTAzCWZpbGU6TGlmZSBPU18wLjIuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjkKZ2FRT3JWSG9lZlN0NFN0TXZQVHgvY2hFZHdkalhuZGlhWlFyd256ckNpbEpCTzNlbXZYcncwS2MzRGlEaVJYd0NJTmFxU1dCcHFhUndwUGtyTGtyRHc9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.9-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXUra2F3U043WTdmUk8xcm1wMzJabllVNERORG9qNnZtdjlxdThPeCs1YXg1T3BvQktuczFieWhvVk0xQmwxcmowUlA1dFZGRjJVYksrZCs0SWlQeUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwMzIxCWZpbGU6TGlmZSBPU18wLjIuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMApMTkFyV0ZQSEQzeG9hRGNXOXpZb2UrWFRoYVA4WSsyMEcwWUczOWExM1ZVdy9OY2laYzdwZ3dkKytpc2x3SWRFYWlTQmw1U3NHQVpBTjNzRkZTeDBEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.10-setup.exe"
     }
   }
 }
