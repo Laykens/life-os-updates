@@ -1,8 +1,8 @@
 
 const prefix = 'life-os-shell-';
-const name = prefix + "e4b993aef65b778e";
+const name = prefix + "e6c3122385980df2";
 const scope = new URL(self.registration.scope);
-const assets = new Set(["assets/Analytics-BOMnPSHO.js","assets/CloudCopyPanel-IxttoZjw.js","assets/CreditWorkspace-C5xwB44f.css","assets/CreditWorkspace-LUDMyhpm.js","assets/CsvImport-CaXQciCU.js","assets/InstallGate-BB0IGM3O.js","assets/NutritionModule-CgpgLo2D.js","assets/PhoneUpdate-CLbkBrnu.js","assets/RecurringPayments-vrgSYR4t.js","assets/TrainingModule-Di8h0PQQ.js","assets/front-FDEYYZ8o.webp","assets/gamer-P4d9q4tI.webp","assets/gym-CzDW47Wi.webp","assets/index-Dt6RViQc.css","assets/index-GvmJZro1.js","assets/jump-DUAoaA5I.webp","assets/logo-CkQLH-PY.js","assets/money-kuz9iloO.webp","assets/phoneBackup-q_pYONHG.js","assets/point-D7jijax8.webp","assets/profile-TMRWulJC.webp","assets/refresh-cw-DtVqO96h.js","assets/side-BU_xNoyb.webp","assets/wave-CpPpY06O.webp","index.html"].map(file => new URL(file, scope).href));
+const assets = new Set(["assets/Analytics-Dh-fQYVT.js","assets/CloudCopyPanel-DB_ZMeBQ.js","assets/CreditWorkspace-BycgPOP8.js","assets/CreditWorkspace-KeXQXe3h.css","assets/CsvImport-B1kPoNAx.js","assets/InstallGate-8iGbLgE3.js","assets/NutritionModule-Cq1ogTjo.js","assets/PhoneUpdate-J9tse7u0.js","assets/RecurringPayments-Bo_U29IA.js","assets/TrainingModule-cYkVAwz-.js","assets/front-FDEYYZ8o.webp","assets/gamer-P4d9q4tI.webp","assets/gym-CzDW47Wi.webp","assets/index-C9GjfpIQ.js","assets/index-DafWpbCC.css","assets/jump-DUAoaA5I.webp","assets/logo-CkQLH-PY.js","assets/money-kuz9iloO.webp","assets/phoneBackup-C4CBUlWo.js","assets/point-D7jijax8.webp","assets/profile-TMRWulJC.webp","assets/refresh-cw-C--ki9Xd.js","assets/side-BU_xNoyb.webp","assets/wave-CpPpY06O.webp","index.html"].map(file => new URL(file, scope).href));
 const index = new URL('index.html', scope).href;
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(name).then(cache => cache.addAll([...assets])));

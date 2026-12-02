@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
-  "notes": "19 тем, серед них скляна «Аврора», плавні анімації вікон, Лайт і Про на компі, коментар і вода в один дотик на телефоні, швидший запуск.",
-  "pub_date": "2026-12-02T10:53:28.909Z",
+  "version": "0.2.5",
+  "notes": "Скляна панель, яку можна вести пальцем; два кольори в кожній темі й свій колір для кожної теми; калькулятор у записі витрат; нова категорія одразу під час запису; форма запису вміщається на екран телефона.",
+  "pub_date": "2026-12-02T11:39:23.953Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVW94MzZjekRDcnIyT0tPNkxRbERkLzlUZGtXL3I1WVk4WEFBOXQ0THBXRWtLZk8zV3N3S0duMStSZTFRT2FLa2gySTFrdXhKRXduM1ZRbFdZTlU2ekFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjA4ODA4CWZpbGU6TGlmZSBPU18wLjIuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjQKUUFHakxRSXNjUXp4aUFMRE5pTzFCMjdSdDZZVjlNaFlZY045enV3eW9qM3VLZmFZbi9vekdlNnlTcmg1RWQ1dVp5Q09rc2Ric2tBSXY4cHpYc0JwQWc9PQo=",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.4-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWh3KzMwbkV1QlVqeU5ZNVpxOUJsS0RIQkZsK2Z0RXJjU2tmQkZBZ1ErN2Vud2Vmb3VaWUtvQkxpWGZ4NitTdWJMYjdxL0dWOVQ5ZmFuelg4cC9XdVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjExNTYzCWZpbGU6TGlmZSBPU18wLjIuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjUKTis2L080Rlg1MnorWkMybXFGZWhxd0d0Um4zeXhWYk1EblRqME5aZjJ3dGhuOWNGWGpNcUpleEdXUXhSYlkvYkNiVHlmeStzMEk1Z3pBQVhsZWNQQmc9PQo=",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.5-setup.exe"
     }
   }
 }
