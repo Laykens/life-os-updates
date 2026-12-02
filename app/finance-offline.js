@@ -1,8 +1,8 @@
 
 const prefix = 'life-os-shell-';
-const name = prefix + "4b88ccd532da19da";
+const name = prefix + "0e4f8bc49aa848fb";
 const scope = new URL(self.registration.scope);
-const assets = new Set(["assets/Analytics-CJ25_Ii5.js","assets/CloudCopyPanel-BzqE7Jc3.js","assets/CreditWorkspace-Bdp4SCur.css","assets/CreditWorkspace-BernrXRN.js","assets/CsvImport-B0yZTLz3.js","assets/InstallGate-Chm6Z0q4.js","assets/NutritionModule-D416RYi6.js","assets/PhoneUpdate-hghheNtW.js","assets/RecurringPayments-BPLbjaJC.js","assets/TrainingModule-6WYCWL59.js","assets/demoFinance-UbCVf4DT.js","assets/front-FDEYYZ8o.webp","assets/gamer-P4d9q4tI.webp","assets/gym-CzDW47Wi.webp","assets/index-CDgzVs2S.css","assets/index-DEh265jU.js","assets/jump-DUAoaA5I.webp","assets/logo-CkQLH-PY.js","assets/money-kuz9iloO.webp","assets/phoneBackup-D24xvlyH.js","assets/point-D7jijax8.webp","assets/profile-TMRWulJC.webp","assets/refresh-cw-CcOPSURD.js","assets/side-BU_xNoyb.webp","assets/swipeClose-uY9_-Yx6.js","assets/wave-CpPpY06O.webp","index.html"].map(file => new URL(file, scope).href));
+const assets = new Set(["assets/Analytics-CzZxoXPr.js","assets/CloudCopyPanel-CZJ8ca47.js","assets/CreditWorkspace-Bdp4SCur.css","assets/CreditWorkspace-C0GIK7H5.js","assets/CsvImport-BZvq0w7n.js","assets/InstallGate-DYB-bhRC.js","assets/NutritionModule-D8wfQm0l.js","assets/PhoneUpdate-CIs3O5QP.js","assets/RecurringPayments-Cn0iq8fN.js","assets/TrainingModule-pXhJ6s07.js","assets/demoFinance-B7F4xep9.js","assets/front-FDEYYZ8o.webp","assets/gamer-P4d9q4tI.webp","assets/gym-CzDW47Wi.webp","assets/index-CDgzVs2S.css","assets/index-DEYZzfYr.js","assets/jump-DUAoaA5I.webp","assets/logo-CkQLH-PY.js","assets/money-kuz9iloO.webp","assets/phoneBackup-CTLJ7Ezl.js","assets/point-D7jijax8.webp","assets/profile-TMRWulJC.webp","assets/refresh-cw-BxwFR9Mr.js","assets/side-BU_xNoyb.webp","assets/swipeClose-D7ha1Dn3.js","assets/wave-CpPpY06O.webp","index.html"].map(file => new URL(file, scope).href));
 const index = new URL('index.html', scope).href;
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(name).then(cache => cache.addAll([...assets])));
