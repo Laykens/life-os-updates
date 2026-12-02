@@ -1,11 +1,11 @@
 {
-  "version": "0.2.10",
-  "notes": "- Імпорт виписки напряму з monobank: картки, період, категорії з твоєї історії й за типом магазину.\n- Налаштування «Категорії за типом магазину» для імпорту.\n- Свайп між вкладками фінансів на телефоні.\n- Нагадування зробити копію на телефоні — раз на 14 днів; у вікні копій видно, чи захищені дані від автоочищення.\n- Дрібні виправлення й прибирання.",
-  "pub_date": "2026-12-02T19:38:41.971Z",
+  "version": "0.2.11",
+  "notes": "- Імпорт виписки: нову категорію можна створити прямо в рядку, як при записі витрати.\n- Обрана категорія сама переноситься на інші операції з тією ж назвою (наприклад, усі поїздки Bolt).",
+  "pub_date": "2026-12-02T19:58:05.416Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXUra2F3U043WTdmUk8xcm1wMzJabllVNERORG9qNnZtdjlxdThPeCs1YXg1T3BvQktuczFieWhvVk0xQmwxcmowUlA1dFZGRjJVYksrZCs0SWlQeUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQwMzIxCWZpbGU6TGlmZSBPU18wLjIuMTBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMApMTkFyV0ZQSEQzeG9hRGNXOXpZb2UrWFRoYVA4WSsyMEcwWUczOWExM1ZVdy9OY2laYzdwZ3dkKytpc2x3SWRFYWlTQmw1U3NHQVpBTjNzRkZTeDBEQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.10-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXNjWGp5NGZGWHJVa1ZZcVk0bGpHTkQyd0dYcktZN2hvbS9rY2JzUWY5YU41bjVUUGtORk50OXEvVlBhcWRYWUEwcmFFa2xNV1NEcWpOU3NXYm54U2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjQxNDg1CWZpbGU6TGlmZSBPU18wLjIuMTFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xMQpsekRWQTVYVEN4dS9XTXZINmNSQmpBT2Y4N05PNTNaclY0TkhrTDJrZWFORzhsdW1Cc1BEU3hBUkxIalpScjlqQ2NmQStRa3BBM1RCWEYwTkJ3alVEQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.11-setup.exe"
     }
   }
 }
