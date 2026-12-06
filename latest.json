@@ -1,11 +1,11 @@
 {
-  "version": "0.2.18",
-  "notes": "- Швидкий мах по операції гортає вкладку, повільне тягнення відкриває кнопки.\n- Вкладку легше перегорнути свайпом по операції.",
-  "pub_date": "2026-12-06T20:46:04.320Z",
+  "version": "0.2.19",
+  "notes": "- Під час свайпу видно сусідню вкладку, перехід без ривка.\n- Повільне тягнення операції більше не гортає вкладку.",
+  "pub_date": "2026-12-06T21:11:10.514Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVW5wMktHVEJTNnR0OENUcnBWZ3ByWm9nWmo3OExNQk5kajc0Rnl4ZHVUUTNsYUcyMVUzekV5WTQrZVZXc0h5TmkzUml0Z3VZcHZEdDR5ckk0eEIvSmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5OTYzCWZpbGU6TGlmZSBPU18wLjIuMThfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xOApwY1Z0YVNZYzNDMDJIbGl6U3ozc3grckRGaVh3QmxJSlJjRTFDbkwxZnVSblFwRjVyU3NzU25MWU1SWitxNzhjaEk5SVBVajJjLzVLY0VZd2ZkcHpCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.18-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXBYQWNHTkxMVEhzcXI4eDNCNzNmNXVUck5LZHcrN2toeXh3eCtkZHV2WEJpblZhNnYwREtSLzBJa2xwWjZ4UXlqQVNlYWlXMHYzWTdON0ZLc1hRU0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkxNDcwCWZpbGU6TGlmZSBPU18wLjIuMTlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xOQpRMmZPcy9JQm1oUmg1eFVROXZJK04zeGxGaUp0UlFOVHJNRkVBTzNIZ2dZRXY4WHFPQkhHMitlYlRMa1hTUUhxc3ppNWRiU3A4T1psbFd1MEplRnVBUT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.19-setup.exe"
     }
   }
 }
