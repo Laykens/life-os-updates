@@ -1,11 +1,11 @@
 {
-  "version": "0.2.15",
-  "notes": "- Меню «Записати»: категорії плитками, вибір одним дотиком.\n- Повна форма операції простіша на телефоні.\n- Програма працює швидше.",
-  "pub_date": "2026-12-02T22:26:39.811Z",
+  "version": "0.2.16",
+  "notes": "- Свайп операції вліво: кнопки «Змінити» й «Видалити».\n- Операція відкривається дотиком будь-де по рядку.\n- Менше випадкових перемикань вкладок свайпом.",
+  "pub_date": "2026-12-06T20:29:07.176Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhHaFBoeitDTlhsQnY1QUhnVDZ0VEc5dVk4bGswdURuUjFnRXU4UE16dUtQZUxmTUs3N1E4ZTJGWXRLNGZNbTRMWVlrcW5iTU1aZGxZanZidlIzOXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjUwMzk4CWZpbGU6TGlmZSBPU18wLjIuMTVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNQp1cnhDdHZJKzJiL2IxbHJ4bGFDVnhFdHI5UytudHRrWEFxRHArM2NJQ2lFWUo4WTc2QUVoelJQb3p5M0s2NmxQdThGUEV5OEEyblJGNHVldmxGRjNBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.15-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhqWU01Ni9PV0pTam1ENU5lakNmOHBGNkU0VkFZTGVQRWIzSTY2SmZnMEhVcWpadHdJVkRKeGFnTW1pL0kvbWNZWVlDbXlMNGVuREhvNnJrRVJUb0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg4OTQ2CWZpbGU6TGlmZSBPU18wLjIuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNgpORytwWUpIS0tZWTdmNTFwazg5bVZGTFdYM1lMUldacUFTMlF2NWR1Y1pYRHNlYXlOdUdnazE2TDdKRitwcy9lcVlzdVpUTnUwNkx5cUJ5dytKV1VCQT09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.16-setup.exe"
     }
   }
 }
