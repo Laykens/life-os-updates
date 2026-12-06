@@ -1,11 +1,11 @@
 {
-  "version": "0.2.20",
-  "notes": "- Нова цифрова панель у «Записати» зі знаками + − × ÷ % =.\n- Відсотки рахуються як на калькуляторі.",
-  "pub_date": "2026-12-06T21:21:26.917Z",
+  "version": "0.2.21",
+  "notes": "- Відкриті кнопки операції закриваються від дотику поруч, прокрутки чи переходу на іншу вкладку.",
+  "pub_date": "2026-12-06T21:33:29.152Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVW5iNXVmLzhJWnNaODFKd3ZQQWd3ZWtNZUxBVXltK0FoN0J0NkVMeVBOaHlpTmFjSVBmbGpGZEgwT1VtdzZIQ1d2RlliMlpPa1B2TGd5NmVTRlRzTFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyMDg2CWZpbGU6TGlmZSBPU18wLjIuMjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4yMApwMVRsdExhOW9DakNJRVRmWGNyNVJGK1FjQW5Ib21VeHEyWm16ckFDRStpTEcvczREYTlRN0lnZ003VGRCNDNQOHh6M283Zkt4RVFPUk1hQUVqNHZBUT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.20-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXRsN0dNWjZyQWpuMzd4aGpCVUlXbDloOFM0eElENGJYenF2SStWcm9ZL0VQWFZ5U1duUUhjNGdTeklPYVFjU1pVK1pKYkZUcTM1aGxDTXpua2NBaEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTkyODA4CWZpbGU6TGlmZSBPU18wLjIuMjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4yMQppUWNnaXZtUnJ1WmdFUlI0alBsaTZrUmt0OVlKQlFVTCtIbE5MZlQ4NmZuM2ZOSXRoRFJrdzRPRzY1WDFnYUcwWGdvV0pOZkxTTldvN1VqR0hQQjJDZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.21-setup.exe"
     }
   }
 }
