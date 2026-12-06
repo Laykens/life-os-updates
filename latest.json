@@ -1,11 +1,11 @@
 {
-  "version": "0.2.16",
-  "notes": "- Свайп операції вліво: кнопки «Змінити» й «Видалити».\n- Операція відкривається дотиком будь-де по рядку.\n- Менше випадкових перемикань вкладок свайпом.",
-  "pub_date": "2026-12-06T20:29:07.176Z",
+  "version": "0.2.17",
+  "notes": "- Плавний свайп вкладок: сторінка їде за пальцем.\n- Свайп по операції не плутається з перегортанням вкладок.",
+  "pub_date": "2026-12-06T20:36:29.182Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVWhqWU01Ni9PV0pTam1ENU5lakNmOHBGNkU0VkFZTGVQRWIzSTY2SmZnMEhVcWpadHdJVkRKeGFnTW1pL0kvbWNZWVlDbXlMNGVuREhvNnJrRVJUb0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg4OTQ2CWZpbGU6TGlmZSBPU18wLjIuMTZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNgpORytwWUpIS0tZWTdmNTFwazg5bVZGTFdYM1lMUldacUFTMlF2NWR1Y1pYRHNlYXlOdUdnazE2TDdKRitwcy9lcVlzdVpUTnUwNkx5cUJ5dytKV1VCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.16-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURVYyMGhNNjloVXRRajVaNndBcVRsTDRBeGZZcGhONm1JOXlac1JFQ3NDa1NXOXpjTU8vL1UxK2FJdmFVQS9CYytadm9uN25XSER0ZmdxZmhkNG5USXFKbVEzR1FIWVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTg5Mzg4CWZpbGU6TGlmZSBPU18wLjIuMTdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xNwpyOWFZRkY1d1N2VjQrcFJ5NENDK1EyejJ4Y05qVFZWTGJBK1dxanFUd1R3eTh4TkpiNzcvK29Pa1FhOFQ2QnJycXRZR1JQazBpOHJ5WjQrbmxoc2ZEZz09Cg==",
+      "url": "https://raw.githubusercontent.com/Laykens/life-os-updates/main/LifeOS-0.2.17-setup.exe"
     }
   }
 }
